@@ -1,0 +1,40 @@
+# ==========================================
+# SAR FLOOD DETECTION - Git Ignore
+# ==========================================
+
+# 1. Python - Environnements virtuels et caches
+sar_env/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 2. Jupyter - Fichiers temporaires
+.ipynb_checkpoints/
+
+# 3. Notebooks de développement et sauvegardes
+notebooks/01_environment_test.ipynb
+notebooks/01_environment_test_backup.ipynb
+
+# 4. Données SAR volumineuses
+data/raw/
+data/processed/
+
+# 5. Tenseurs PyTorch volumineux
+outputs/data/sar_tensors.pt
+
+# 6. QGIS - Fichiers temporaires
+*.qgz~
+*.qgs~
+*.qgd
+*.tif.aux.xml
+
+# 7. Fichiers système et journaux
+*.log
+.DS_Store
+Thumbs.db
+
+# 8. Configuration des éditeurs
+.vscode/
+.idea/
