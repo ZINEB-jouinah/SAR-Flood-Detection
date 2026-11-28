@@ -1,4 +1,4 @@
-# SAR Flood Detection — Ksar El Kébir, Morocco
+﻿# SAR Flood Detection — Ksar El Kébir, Morocco
 
 ### Flood Mapping Using Sentinel-1 SAR Imagery and Deep Learning
 
@@ -51,16 +51,16 @@ These metrics describe performance on the selected test subset and should not be
 
 ## 6. Flood Detection Map
 
-![Flood Detection Map — Ksar El Kébir](outputs/maps/Carte_Inondation_Ksar_El_Kebir_finale.png)
+![Flood Detection Map — Ksar El Kébir](outputs/maps/ksar_el_kebir_flood_map.png)
 
 The final map is available as:
 
-- [PDF Map](outputs/maps/Carte_Inondation_Ksar_El_Kebir_finale.pdf)
-- [PNG Map](outputs/maps/Carte_Inondation_Ksar_El_Kebir_finale.png)
+
+- [PNG Map](outputs/maps/ksar_el_kebir_flood_map.png)
 - [GeoTIFF Classification](outputs/maps/flood_detection_map.tif)
 - [QGIS Project](SAR_Flood_Detection.qgz)
 
-**Classification and cartographic results:** The flood classification GeoTIFF and the final PNG/PDF maps were generated using a probability threshold of **0.70**, consistent with the threshold used for model evaluation.
+**Classification and cartographic results:** The flood classification GeoTIFF and the final PNG map were generated using a probability threshold of **0.70**, consistent with the threshold used for model evaluation.
 
 The map represents predictions across the study-area patches, whereas the reported IoU and Dice scores were calculated only on the held-out test subset. The mapped zones are therefore considered potentially flooded areas and have not been independently validated in the field.
 
