@@ -67,9 +67,27 @@ The map represents predictions across the study-area patches, whereas the report
 ## 7. Repository Structure
 
 ```text
+
 SAR_Flood_Detection/
-├── data/
+│
+├── README.md
+├── .gitignore
+├── SAR_Flood_Detection.qgz
+│
 ├── notebooks/
 │   └── SAR_Flood_Detection_notebook_propre.ipynb
-├── outputs/
-│   ├
+│
+├── src/
+│   ├── finaliser_cartographie.py
+│   └── carte_style_premiere_centree.py
+│
+└── outputs/
+    ├── maps/
+    │   ├── flood_detection_map.tif
+    │   └── ksar_el_kebir_flood_map.png
+    │
+    └── models/
+        ├── unet_best.pth
+        └── unet_final_ksar_el_kebir.pth
+
+```
