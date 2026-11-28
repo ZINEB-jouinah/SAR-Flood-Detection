@@ -38,3 +38,16 @@ Thumbs.db
 # 8. Configuration des éditeurs
 .vscode/
 .idea/
+# Anciennes versions des scripts cartographiques
+src/carte_style_premiere.py
+src/carte_style_premiere_corrige.py
+
+# Exports cartographiques intermédiaires
+outputs/maps/Carte_Inondation_Ksar_El_Kebir_centree.png
+outputs/maps/Carte_Inondation_Ksar_El_Kebir_centree.pdf
+outputs/maps/Carte_Inondation_Ksar_El_Kebir_style_premiere.png
+outputs/maps/Carte_Inondation_Ksar_El_Kebir_style_premiere.pdf
+# Anciennes cartes et exports intermédiaires
+outputs/maps/Carte_Inondation_Ksar_El_Kebir_finale.pdf
+outputs/maps/Carte_Inondation_Ksar_El_Kebir_centree.*
+outputs/maps/Carte_Inondation_Ksar_El_Kebir_style_premiere.*

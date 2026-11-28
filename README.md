@@ -60,7 +60,9 @@ The final map is available as:
 - [GeoTIFF Classification](outputs/maps/flood_detection_map.tif)
 - [QGIS Project](SAR_Flood_Detection.qgz)
 
-**Important methodological note:** The existing classification GeoTIFF was originally produced using a threshold of 0.50, while the reported model evaluation uses 0.70. The map and test metrics therefore represent different threshold settings and should not be treated as an identical evaluation output without regeneration and verification.
+**Classification and cartographic results:** The flood classification GeoTIFF and the final PNG/PDF maps were generated using a probability threshold of **0.70**, consistent with the threshold used for model evaluation.
+
+The map represents predictions across the study-area patches, whereas the reported IoU and Dice scores were calculated only on the held-out test subset. The mapped zones are therefore considered potentially flooded areas and have not been independently validated in the field.
 
 ## 7. Repository Structure
 
